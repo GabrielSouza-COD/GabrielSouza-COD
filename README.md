@@ -2,7 +2,7 @@
 
 **`Engenharia da Computação | Desenvolvedor Full Stack em formação`**
 
-Meu nome é Gabriel Souza Pereira, tenho 19 anos e sou natural da Bahia. Atualmente estou cursando Engenharia da Computação na FAINOR e estudando desenvolvimento de sites web. Sou fissurado em programação e tecnologia.
+Meu nome é Gabriel Souza Pereira, tenho 20 anos e sou natural da Bahia. Atualmente estou cursando Engenharia da Computação na FAINOR e estudando desenvolvimento de sites web. Sou fissurado em programação e tecnologia.
 📲 Conecte-se comigo: "[Instagram](https://www.instagram.com/gabriielsouzap/)" | "[LinkedIn](https://www.linkedin.com/in/gabriel-souza-258a96361/)"
 
 <a href="https://www.linkedin.com/in/gabriel-souza-258a96361/" target="blank"><img align="center" src="https://www.svgrepo.com/show/354000/linkedin-icon.svg" alt="apoorvtyagi" height="50" width="30"/></a>&nbsp;
